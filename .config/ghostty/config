@@ -1,0 +1,14 @@
+theme = catppuccin-mocha.conf
+font-family = "MesloLGL Nerd Font"
+font-thicken = true
+
+shell-integration-features = no-cursor
+cursor-style = block
+cursor-style-blink = false
+cursor-color = a6e3a1
+cursor-text = 011627
+adjust-underline-position = 16
+adjust-underline-thickness = 1
+
+background = 011627 
+
